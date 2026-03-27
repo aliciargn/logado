@@ -1,0 +1,135 @@
+[
+  {
+    "keyword": "var",
+    "timestamp": "2026-03-20 22:09:44",
+    "file": "selection.js",
+    "line": 1,
+    "column": 1
+  },
+  {
+    "keyword": "new",
+    "timestamp": "2026-03-20 22:09:44",
+    "file": "selection.js",
+    "line": 1,
+    "column": 15
+  },
+  {
+    "keyword": "Array",
+    "timestamp": "2026-03-20 22:09:44",
+    "file": "selection.js",
+    "line": 1,
+    "column": 19
+  },
+  {
+    "keyword": "function",
+    "timestamp": "2026-03-25 20:21:54",
+    "file": "selection.js",
+    "line": 1,
+    "column": 1
+  },
+  {
+    "keyword": "let",
+    "timestamp": "2026-03-25 20:21:54",
+    "file": "selection.js",
+    "line": 2,
+    "column": 3
+  },
+  {
+    "keyword": "length",
+    "timestamp": "2026-03-25 20:21:54",
+    "file": "selection.js",
+    "line": 2,
+    "column": 15
+  },
+  {
+    "keyword": "for",
+    "timestamp": "2026-03-25 20:21:54",
+    "file": "selection.js",
+    "line": 4,
+    "column": 3
+  },
+  {
+    "keyword": "let",
+    "timestamp": "2026-03-25 20:21:54",
+    "file": "selection.js",
+    "line": 2,
+    "column": 3
+  },
+  {
+    "keyword": "let",
+    "timestamp": "2026-03-25 20:21:54",
+    "file": "selection.js",
+    "line": 2,
+    "column": 3
+  },
+  {
+    "keyword": "do",
+    "timestamp": "2026-03-25 20:21:54",
+    "file": "selection.js",
+    "line": 8,
+    "column": 45
+  },
+  {
+    "keyword": "for",
+    "timestamp": "2026-03-25 20:21:54",
+    "file": "selection.js",
+    "line": 4,
+    "column": 3
+  },
+  {
+    "keyword": "let",
+    "timestamp": "2026-03-25 20:21:54",
+    "file": "selection.js",
+    "line": 2,
+    "column": 3
+  },
+  {
+    "keyword": "if",
+    "timestamp": "2026-03-25 20:21:54",
+    "file": "selection.js",
+    "line": 10,
+    "column": 7
+  },
+  {
+    "keyword": "if",
+    "timestamp": "2026-03-25 20:21:54",
+    "file": "selection.js",
+    "line": 10,
+    "column": 7
+  },
+  {
+    "keyword": "let",
+    "timestamp": "2026-03-25 20:21:54",
+    "file": "selection.js",
+    "line": 2,
+    "column": 3
+  },
+  {
+    "keyword": "return",
+    "timestamp": "2026-03-25 20:21:54",
+    "file": "selection.js",
+    "line": 23,
+    "column": 3
+  },
+  {
+    "keyword": "let",
+    "timestamp": "2026-03-25 20:21:54",
+    "file": "selection.js",
+    "line": 2,
+    "column": 3
+  },
+  {
+    "keyword": "console",
+    "timestamp": "2026-03-25 20:21:54",
+    "file": "selection.js",
+    "line": 28,
+    "column": 1
+  },
+  {
+    "keyword": "log",
+    "timestamp": "2026-03-25 20:21:54",
+    "file": "selection.js",
+    "line": 28,
+    "column": 9
+  }
+]

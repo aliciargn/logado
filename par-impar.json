@@ -1,0 +1,72 @@
+[
+  {
+    "keyword": "if",
+    "timestamp": "2026-02-26 22:08:10",
+    "file": "par-impar.js",
+    "line": 2,
+    "column": 1
+  },
+  {
+    "keyword": "alert",
+    "timestamp": "2026-02-26 22:08:32",
+    "file": "par-impar.js",
+    "line": 3,
+    "column": 5
+  },
+  {
+    "keyword": "else",
+    "timestamp": "2026-02-26 22:08:46",
+    "file": "par-impar.js",
+    "line": 4,
+    "column": 1
+  },
+  {
+    "keyword": "alert",
+    "timestamp": "2026-02-26 22:08:52",
+    "file": "par-impar.js",
+    "line": 5,
+    "column": 5
+  },
+  {
+    "keyword": "E",
+    "timestamp": "2026-02-26 22:17:34",
+    "file": "par-impar.js",
+    "line": 1,
+    "column": 14
+  },
+  {
+    "keyword": "for",
+    "timestamp": "2026-02-26 22:19:45",
+    "file": "par-impar.js",
+    "line": 3,
+    "column": 1
+  },
+  {
+    "keyword": "if",
+    "timestamp": "2026-02-26 22:20:51",
+    "file": "par-impar.js",
+    "line": 5,
+    "column": 5
+  },
+  {
+    "keyword": "else",
+    "timestamp": "2026-02-26 22:21:31",
+    "file": "par-impar.js",
+    "line": 8,
+    "column": 5
+  },
+  {
+    "keyword": "alert",
+    "timestamp": "2026-02-26 22:21:55",
+    "file": "par-impar.js",
+    "line": 10,
+    "column": 5
+  },
+  {
+    "keyword": "for",
+    "timestamp": "2026-02-27 22:23:09",
+    "file": "par-impar.js",
+    "line": 12,
+    "column": 1
+  }
+]

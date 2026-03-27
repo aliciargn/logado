@@ -1,0 +1,37 @@
+[
+  {
+    "keyword": "E",
+    "timestamp": "2026-03-03 21:24:53",
+    "file": "exercicio_07.js",
+    "line": 1,
+    "column": 106
+  },
+  {
+    "keyword": "while",
+    "timestamp": "2026-03-03 21:35:00",
+    "file": "exercicio_07.js",
+    "line": 4,
+    "column": 1
+  },
+  {
+    "keyword": "while",
+    "timestamp": "2026-03-03 21:50:18",
+    "file": "exercicio_07.js",
+    "line": 4,
+    "column": 1
+  },
+  {
+    "keyword": "console",
+    "timestamp": "2026-03-03 21:51:00",
+    "file": "exercicio_07.js",
+    "line": 8,
+    "column": 1
+  },
+  {
+    "keyword": "log",
+    "timestamp": "2026-03-03 21:51:04",
+    "file": "exercicio_07.js",
+    "line": 8,
+    "column": 9
+  }
+]

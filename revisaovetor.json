@@ -1,0 +1,177 @@
+[
+  {
+    "keyword": "let",
+    "timestamp": "2026-03-26 19:35:55",
+    "file": "revisaovetor.js",
+    "line": 1,
+    "column": 1
+  },
+  {
+    "keyword": "parseInt",
+    "timestamp": "2026-03-26 19:35:55",
+    "file": "revisaovetor.js",
+    "line": 1,
+    "column": 18
+  },
+  {
+    "keyword": "prompt",
+    "timestamp": "2026-03-26 19:35:55",
+    "file": "revisaovetor.js",
+    "line": 1,
+    "column": 27
+  },
+  {
+    "keyword": "let",
+    "timestamp": "2026-03-26 19:37:45",
+    "file": "revisaovetor.js",
+    "line": 3,
+    "column": 45
+  },
+  {
+    "keyword": "parseInt",
+    "timestamp": "2026-03-26 19:37:45",
+    "file": "revisaovetor.js",
+    "line": 3,
+    "column": 45
+  },
+  {
+    "keyword": "prompt",
+    "timestamp": "2026-03-26 19:37:45",
+    "file": "revisaovetor.js",
+    "line": 3,
+    "column": 45
+  },
+  {
+    "keyword": "let",
+    "timestamp": "2026-03-26 19:37:46",
+    "file": "revisaovetor.js",
+    "line": 3,
+    "column": 1
+  },
+  {
+    "keyword": "parseInt",
+    "timestamp": "2026-03-26 19:37:46",
+    "file": "revisaovetor.js",
+    "line": 3,
+    "column": 18
+  },
+  {
+    "keyword": "prompt",
+    "timestamp": "2026-03-26 19:37:46",
+    "file": "revisaovetor.js",
+    "line": 3,
+    "column": 27
+  },
+  {
+    "keyword": "let",
+    "timestamp": "2026-03-26 19:39:28",
+    "file": "revisaovetor.js",
+    "line": 1,
+    "column": 1
+  },
+  {
+    "keyword": "parseInt",
+    "timestamp": "2026-03-26 19:39:28",
+    "file": "revisaovetor.js",
+    "line": 1,
+    "column": 18
+  },
+  {
+    "keyword": "prompt",
+    "timestamp": "2026-03-26 19:39:28",
+    "file": "revisaovetor.js",
+    "line": 1,
+    "column": 27
+  },
+  {
+    "keyword": "let",
+    "timestamp": "2026-03-26 19:44:13",
+    "file": "revisaovetor.js",
+    "line": 3,
+    "column": 1
+  },
+  {
+    "keyword": "parseInt",
+    "timestamp": "2026-03-26 19:44:13",
+    "file": "revisaovetor.js",
+    "line": 3,
+    "column": 18
+  },
+  {
+    "keyword": "prompt",
+    "timestamp": "2026-03-26 19:44:13",
+    "file": "revisaovetor.js",
+    "line": 3,
+    "column": 27
+  },
+  {
+    "keyword": "for",
+    "timestamp": "2026-03-26 19:45:39",
+    "file": "revisaovetor.js",
+    "line": 3,
+    "column": 1
+  },
+  {
+    "keyword": "for",
+    "timestamp": "2026-03-26 19:46:17",
+    "file": "revisaovetor.js",
+    "line": 5,
+    "column": 1
+  },
+  {
+    "keyword": "let",
+    "timestamp": "2026-03-26 19:46:17",
+    "file": "revisaovetor.js",
+    "line": 6,
+    "column": 1
+  },
+  {
+    "keyword": "for",
+    "timestamp": "2026-03-26 19:50:29",
+    "file": "revisaovetor.js",
+    "line": 3,
+    "column": 1
+  },
+  {
+    "keyword": "let",
+    "timestamp": "2026-03-26 19:50:29",
+    "file": "revisaovetor.js",
+    "line": 3,
+    "column": 5
+  },
+  {
+    "keyword": "for",
+    "timestamp": "2026-03-26 19:50:39",
+    "file": "revisaovetor.js",
+    "line": 5,
+    "column": 5
+  },
+  {
+    "keyword": "let",
+    "timestamp": "2026-03-26 19:50:39",
+    "file": "revisaovetor.js",
+    "line": 5,
+    "column": 9
+  },
+  {
+    "keyword": "parseInt",
+    "timestamp": "2026-03-26 19:53:41",
+    "file": "revisaovetor.js",
+    "line": 5,
+    "column": 15
+  },
+  {
+    "keyword": "prompt",
+    "timestamp": "2026-03-26 19:53:41",
+    "file": "revisaovetor.js",
+    "line": 5,
+    "column": 24
+  },
+  {
+    "keyword": "for",
+    "timestamp": "2026-03-26 19:54:19",
+    "file": "revisaovetor.js",
+    "line": 6,
+    "column": 1
+  }
+]

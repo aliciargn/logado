@@ -1,0 +1,44 @@
+[
+  {
+    "keyword": "alert",
+    "timestamp": "2026-02-20 21:18:14",
+    "file": "for.js",
+    "line": 1,
+    "column": 1
+  },
+  {
+    "keyword": "alert",
+    "timestamp": "2026-02-20 21:21:01",
+    "file": "for.js",
+    "line": 2,
+    "column": 5
+  },
+  {
+    "keyword": "for",
+    "timestamp": "2026-02-20 21:22:52",
+    "file": "for.js",
+    "line": 4,
+    "column": 1
+  },
+  {
+    "keyword": "for",
+    "timestamp": "2026-02-20 21:24:42",
+    "file": "for.js",
+    "line": 4,
+    "column": 1
+  },
+  {
+    "keyword": "alert",
+    "timestamp": "2026-02-20 21:25:23",
+    "file": "for.js",
+    "line": 5,
+    "column": 5
+  },
+  {
+    "keyword": "alert",
+    "timestamp": "2026-02-20 21:31:31",
+    "file": "for.js",
+    "line": 10,
+    "column": 5
+  }
+]

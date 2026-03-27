@@ -1,0 +1,205 @@
+[
+  {
+    "keyword": "const",
+    "timestamp": "2026-03-26 20:21:08",
+    "file": "funcaovetor.js",
+    "line": 7,
+    "column": 1
+  },
+  {
+    "keyword": "let",
+    "timestamp": "2026-03-26 20:21:08",
+    "file": "funcaovetor.js",
+    "line": 8,
+    "column": 1
+  },
+  {
+    "keyword": "parseInt",
+    "timestamp": "2026-03-26 20:21:08",
+    "file": "funcaovetor.js",
+    "line": 8,
+    "column": 15
+  },
+  {
+    "keyword": "prompt",
+    "timestamp": "2026-03-26 20:21:08",
+    "file": "funcaovetor.js",
+    "line": 8,
+    "column": 24
+  },
+  {
+    "keyword": "for",
+    "timestamp": "2026-03-26 20:21:08",
+    "file": "funcaovetor.js",
+    "line": 9,
+    "column": 1
+  },
+  {
+    "keyword": "let",
+    "timestamp": "2026-03-26 20:21:08",
+    "file": "funcaovetor.js",
+    "line": 8,
+    "column": 1
+  },
+  {
+    "keyword": "parseInt",
+    "timestamp": "2026-03-26 20:21:08",
+    "file": "funcaovetor.js",
+    "line": 8,
+    "column": 15
+  },
+  {
+    "keyword": "prompt",
+    "timestamp": "2026-03-26 20:21:08",
+    "file": "funcaovetor.js",
+    "line": 8,
+    "column": 24
+  },
+  {
+    "keyword": "for",
+    "timestamp": "2026-03-26 20:21:08",
+    "file": "funcaovetor.js",
+    "line": 9,
+    "column": 1
+  },
+  {
+    "keyword": "let",
+    "timestamp": "2026-03-26 20:21:08",
+    "file": "funcaovetor.js",
+    "line": 8,
+    "column": 1
+  },
+  {
+    "keyword": "for",
+    "timestamp": "2026-03-26 20:47:34",
+    "file": "funcaovetor.js",
+    "line": 3,
+    "column": 5
+  },
+  {
+    "keyword": "let",
+    "timestamp": "2026-03-26 20:47:34",
+    "file": "funcaovetor.js",
+    "line": 3,
+    "column": 9
+  },
+  {
+    "keyword": "parseInt",
+    "timestamp": "2026-03-26 20:47:46",
+    "file": "funcaovetor.js",
+    "line": 4,
+    "column": 22
+  },
+  {
+    "keyword": "prompt",
+    "timestamp": "2026-03-26 20:47:46",
+    "file": "funcaovetor.js",
+    "line": 4,
+    "column": 31
+  },
+  {
+    "keyword": "for",
+    "timestamp": "2026-03-26 20:48:04",
+    "file": "funcaovetor.js",
+    "line": 7,
+    "column": 5
+  },
+  {
+    "keyword": "let",
+    "timestamp": "2026-03-26 20:48:04",
+    "file": "funcaovetor.js",
+    "line": 7,
+    "column": 9
+  },
+  {
+    "keyword": "let",
+    "timestamp": "2026-03-26 20:48:36",
+    "file": "funcaovetor.js",
+    "line": 2,
+    "column": 1
+  },
+  {
+    "keyword": "parseInt",
+    "timestamp": "2026-03-26 20:48:36",
+    "file": "funcaovetor.js",
+    "line": 2,
+    "column": 15
+  },
+  {
+    "keyword": "prompt",
+    "timestamp": "2026-03-26 20:48:36",
+    "file": "funcaovetor.js",
+    "line": 2,
+    "column": 24
+  },
+  {
+    "keyword": "const",
+    "timestamp": "2026-03-26 20:51:01",
+    "file": "funcaovetor.js",
+    "line": 13,
+    "column": 1
+  },
+  {
+    "keyword": "let",
+    "timestamp": "2026-03-26 20:51:01",
+    "file": "funcaovetor.js",
+    "line": 14,
+    "column": 1
+  },
+  {
+    "keyword": "parseInt",
+    "timestamp": "2026-03-26 20:51:01",
+    "file": "funcaovetor.js",
+    "line": 14,
+    "column": 15
+  },
+  {
+    "keyword": "prompt",
+    "timestamp": "2026-03-26 20:51:01",
+    "file": "funcaovetor.js",
+    "line": 14,
+    "column": 24
+  },
+  {
+    "keyword": "for",
+    "timestamp": "2026-03-26 20:51:01",
+    "file": "funcaovetor.js",
+    "line": 15,
+    "column": 1
+  },
+  {
+    "keyword": "let",
+    "timestamp": "2026-03-26 20:51:01",
+    "file": "funcaovetor.js",
+    "line": 14,
+    "column": 1
+  },
+  {
+    "keyword": "parseInt",
+    "timestamp": "2026-03-26 20:51:01",
+    "file": "funcaovetor.js",
+    "line": 14,
+    "column": 15
+  },
+  {
+    "keyword": "prompt",
+    "timestamp": "2026-03-26 20:51:01",
+    "file": "funcaovetor.js",
+    "line": 14,
+    "column": 24
+  },
+  {
+    "keyword": "for",
+    "timestamp": "2026-03-26 20:51:01",
+    "file": "funcaovetor.js",
+    "line": 15,
+    "column": 1
+  },
+  {
+    "keyword": "let",
+    "timestamp": "2026-03-26 20:51:01",
+    "file": "funcaovetor.js",
+    "line": 14,
+    "column": 1
+  }
+]

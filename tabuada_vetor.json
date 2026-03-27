@@ -1,0 +1,16 @@
+[
+  {
+    "keyword": "for",
+    "timestamp": "2026-03-13 19:55:57",
+    "file": "tabuada_vetor.js",
+    "line": 7,
+    "column": 1
+  },
+  {
+    "keyword": "break",
+    "timestamp": "2026-03-13 19:57:11",
+    "file": "tabuada_vetor.js",
+    "line": 8,
+    "column": 34
+  }
+]

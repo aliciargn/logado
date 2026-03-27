@@ -1,0 +1,37 @@
+[
+  {
+    "keyword": "for",
+    "timestamp": "2026-02-26 20:11:37",
+    "file": "jogos.js",
+    "line": 7,
+    "column": 5
+  },
+  {
+    "keyword": "alert",
+    "timestamp": "2026-02-26 20:18:05",
+    "file": "jogos.js",
+    "line": 10,
+    "column": 5
+  },
+  {
+    "keyword": "alert",
+    "timestamp": "2026-02-26 20:26:27",
+    "file": "jogos.js",
+    "line": 11,
+    "column": 1
+  },
+  {
+    "keyword": "alert",
+    "timestamp": "2026-02-26 20:28:52",
+    "file": "jogos.js",
+    "line": 6,
+    "column": 1
+  },
+  {
+    "keyword": "for",
+    "timestamp": "2026-02-26 20:41:47",
+    "file": "jogos.js",
+    "line": 2,
+    "column": 1
+  }
+]
